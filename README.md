@@ -4,6 +4,8 @@
 
 **⚠️ 重要：v1.1.0 修复了音画同步问题，请确保使用最新版本**
 
+📦 **GitHub 仓库**: https://github.com/aotian/openclaw-tutor-skill
+
 ## 快速开始
 
 ### 安装
@@ -11,10 +13,10 @@
 ```bash
 # 方法1: Git 克隆（推荐，方便更新）
 cd ~/.openclaw/workspace/skills
-git clone https://github.com/YOUR_USERNAME/openclaw-tutor-skill.git tutor
+git clone https://github.com/aotian/openclaw-tutor-skill.git tutor
 
 # 方法2: 下载 ZIP
-# 访问 https://github.com/YOUR_USERNAME/openclaw-tutor-skill/releases
+# 访问 https://github.com/aotian/openclaw-tutor-skill/releases
 ```
 
 ### 核心工作流
