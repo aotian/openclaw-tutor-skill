@@ -1,0 +1,28 @@
+name: tutor
+version: 1.1.0
+description: |
+  OpenClaw Tutor Skill - 数学教学视频生成工具
+  核心功能：数学分析 → HTML可视化 → 分镜脚本 → TTS音频 → Manim动画
+  关键特性：音画同步，字幕整句显示与音频精确对齐
+
+author: OpenClaw
+license: MIT
+
+requirements:
+  - manim
+  - edge-tts
+
+entry:
+  scaffold: templates/script_scaffold.py
+  skill: SKILL.md
+
+changelog: |
+  v1.1.0 (2026-03-20):
+    - 修复音画同步问题
+    - 强制启用音频 (self.add_sound 不再允许注释)
+    - 新增 show_subtitle_synced() 方法
+    - 添加音画同步强制规则文档
+  
+  v1.0.0 (2026-03-19):
+    - 初始版本
+    - 数学教学视频生成 workflow
